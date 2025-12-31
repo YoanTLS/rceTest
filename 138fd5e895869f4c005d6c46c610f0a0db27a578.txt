@@ -1,0 +1,31 @@
+GET / HTTP/1.1
+Host: akama.arc.nasa.gov
+User-Agent: Mozilla/5.0 (Knoppix; Linux x86_64; rv:127.0) Gecko/20100101 Firefox/127.0
+Accept-Charset: utf-8
+Accept-Encoding: gzip
+
+HTTP/1.1 200 OK
+Connection: close
+Accept-Ranges: bytes
+Content-Type: text/html
+Date: Tue, 14 Oct 2025 13:34:04 GMT
+Etag: "7fe4a650baf1d51:0"
+Last-Modified: Wed, 04 Mar 2020 00:17:39 GMT
+Server: Microsoft-IIS/10.0
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Vary: Accept-Encoding
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Powered-By: ASP.NET
+X-Xss-Protection: 1; mode=block
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Refresh" content="0; url=https://asrs.arc.nasa.gov/report/electronic.html" />
+	</head>
+</html>
+
+
+
+https://akama.arc.nasa.gov:443
